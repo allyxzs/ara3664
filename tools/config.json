@@ -1,0 +1,33 @@
+{
+ "n": 3664,
+ "name": "Parks & Protected Areas Field Practice Coach",
+ "function": "plans a gentle field-practice routine for park circuits: sessions, waypoints, review time and a 4-week goal",
+ "palette": "#65a30d",
+ "layout": "rail",
+ "port": 36640,
+ "defaults": [
+  3.0,
+  50.0,
+  8.0,
+  25.0
+ ],
+ "result": [
+  2.5,
+  24.0,
+  37.5,
+  12.0
+ ],
+ "inputs": [
+  "Practice sessions per week",
+  "Minutes per session",
+  "Waypoints per session",
+  "Review share (%)"
+ ],
+ "outputs": [
+  "Practice hours per week",
+  "Waypoints per week",
+  "Review minutes per week",
+  "4-week sessions goal"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"44\" cy=\"46\" r=\"26\" fill=\"#65a30d\"/><circle cx=\"80\" cy=\"58\" r=\"20\" fill=\"#65a30d\" opacity=\".65\"/><path d=\"M44 68 V106 M80 74 V106 M14 106 H106\" stroke=\"#65a30d\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>"
+}
